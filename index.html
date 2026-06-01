@@ -910,6 +910,37 @@
             max-height: 92vh;
             object-fit: contain;
             border-radius: 0.5rem;
+            transition: opacity 0.2s ease;
+        }
+
+        .preview-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 44px;
+            height: 44px;
+            border: 1px solid rgba(255,255,255,0.25);
+            border-radius: 50%;
+            background: rgba(0,0,0,0.4);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            z-index: 10;
+        }
+        .preview-nav:hover {
+            background: rgba(255,255,255,0.15);
+            border-color: rgba(255,255,255,0.6);
+        }
+        .preview-nav svg { pointer-events: none; }
+        .preview-prev { left: 1.5rem; }
+        .preview-next { right: 1.5rem; }
+        .preview-nav.disabled {
+            opacity: 0.2;
+            cursor: default;
+            pointer-events: none;
         }
         
         /* ============================================
@@ -1709,8 +1740,14 @@
     </div>
 
     <!-- 全屏图片预览 -->
-    <div class="img-preview-overlay" id="imgPreviewOverlay" style="position: fixed; inset: 0; background: rgba(0,0,0,0.95); display: flex; align-items: center; justify-content: center; z-index: 200; cursor: zoom-out; opacity: 0; pointer-events: none; transition: opacity 0.3s ease;">
-        <img id="imgPreviewImg" src="" alt="preview" style="max-width: 92vw; max-height: 92vh; object-fit: contain; border-radius: 0.5rem;">
+    <div class="img-preview-overlay" id="imgPreviewOverlay">
+        <button class="preview-nav preview-prev" id="previewPrev" aria-label="上一张">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <img id="imgPreviewImg" src="" alt="preview">
+        <button class="preview-nav preview-next" id="previewNext" aria-label="下一张">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
     </div>
 
     <!-- ============================================
@@ -1764,6 +1801,8 @@
             window.openModal = function(id) {
                 const item = portfolioItems.find(p => p.id === id);
                 if (!item) return;
+                window._previewItem = item;
+                window._previewIdx = 0;
 
                 const overlay = document.getElementById('modalOverlay');
                 const gallery = document.getElementById('modalGallery');
@@ -1791,20 +1830,65 @@
             window._showPreview = function(src) {
                 const previewOv = document.getElementById('imgPreviewOverlay');
                 const previewImg = document.getElementById('imgPreviewImg');
-                if (previewOv && previewImg) {
+                if (previewOv && previewImg && window._previewItem) {
+                    const images = window._previewItem.images;
+                    const idx = images.indexOf(src);
+                    window._previewIdx = idx >= 0 ? idx : 0;
                     previewImg.src = src;
                     previewOv.classList.add('active');
+                    window._updatePreviewNav();
                 }
+            };
+
+            // ---------- Preview Navigation ----------
+            window._previewNav = function(dir) {
+                if (!window._previewItem) return;
+                const images = window._previewItem.images;
+                let idx = window._previewIdx + dir;
+                if (idx < 0) idx = 0;
+                if (idx >= images.length) idx = images.length - 1;
+                window._previewIdx = idx;
+                const previewImg = document.getElementById('imgPreviewImg');
+                if (previewImg) {
+                    previewImg.style.opacity = '0';
+                    setTimeout(() => {
+                        previewImg.src = images[idx];
+                        previewImg.style.opacity = '1';
+                    }, 150);
+                }
+                window._updatePreviewNav();
+            };
+
+            window._updatePreviewNav = function() {
+                if (!window._previewItem) return;
+                const images = window._previewItem.images;
+                const prevBtn = document.getElementById('previewPrev');
+                const nextBtn = document.getElementById('previewNext');
+                if (prevBtn) prevBtn.classList.toggle('disabled', window._previewIdx <= 0);
+                if (nextBtn) nextBtn.classList.toggle('disabled', window._previewIdx >= images.length - 1);
             };
 
             // Close image preview
             const imgPreviewOv = document.getElementById('imgPreviewOverlay');
             if (imgPreviewOv) {
-                imgPreviewOv.addEventListener('click', () => {
+                imgPreviewOv.addEventListener('click', (e) => {
+                    if (e.target.closest('.preview-nav')) return;
                     imgPreviewOv.classList.remove('active');
                     document.getElementById('imgPreviewImg').src = '';
                 });
             }
+
+            // ---------- Keyboard Navigation ----------
+            document.addEventListener('keydown', (e) => {
+                const previewOv = document.getElementById('imgPreviewOverlay');
+                if (!previewOv || !previewOv.classList.contains('active')) return;
+                if (e.key === 'ArrowLeft') window._previewNav(-1);
+                if (e.key === 'ArrowRight') window._previewNav(1);
+                if (e.key === 'Escape') {
+                    previewOv.classList.remove('active');
+                    document.getElementById('imgPreviewImg').src = '';
+                }
+            });
 
             const modalOverlay = document.getElementById('modalOverlay');
             if (modalOverlay) {
