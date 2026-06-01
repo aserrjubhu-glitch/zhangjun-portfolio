@@ -1,0 +1,1925 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="张俊 - 跨境电商视觉设计师，8年设计经验，6年跨境电商经验。专注于平面设计、AI创意生图、产品精修、创意排版。">
+    <meta name="keywords" content="跨境电商设计,平面设计,AI创意生图,产品精修,创意排版,作品集,张俊">
+    <meta name="author" content="张俊">
+    <title>张俊 | 跨境电商视觉设计师</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #000000;
+            --bg-elevated: #0a0a0a;
+            --bg-card: #111111;
+            --text: #ffffff;
+            --text-secondary: #999999;
+            --text-muted: #666666;
+            --border: #222222;
+            --border-light: #333333;
+            --accent: #ffffff;
+            --font: 'Inter', 'Noto Sans SC', -apple-system, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font);
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: opacity 0.2s ease;
+        }
+
+        a:hover {
+            opacity: 0.7;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            background: none;
+            color: inherit;
+            font-size: inherit;
+        }
+
+        input, textarea, select {
+            font-family: inherit;
+            font-size: inherit;
+            background: transparent;
+            color: var(--text);
+            border: 1px solid var(--border);
+            outline: none;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            border-color: var(--text);
+        }
+
+        select {
+            color: var(--text);
+        }
+
+        select option {
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        ::placeholder {
+            color: var(--text-muted);
+        }
+
+        /* ============================================
+           Typography
+           ============================================ */
+        .text-xs { font-size: 0.75rem; }
+        .text-sm { font-size: 0.875rem; }
+        .text-base { font-size: 1rem; }
+        .text-lg { font-size: 1.125rem; }
+        .text-xl { font-size: 1.25rem; }
+        .text-2xl { font-size: 1.5rem; }
+        .text-3xl { font-size: 2rem; }
+        .text-4xl { font-size: 3rem; }
+        .text-5xl { font-size: 4rem; }
+        .text-6xl { font-size: 5rem; }
+        .text-7xl { font-size: 6rem; }
+        .text-8xl { font-size: 7rem; }
+
+        .font-light { font-weight: 300; }
+        .font-normal { font-weight: 400; }
+        .font-medium { font-weight: 500; }
+        .font-semibold { font-weight: 600; }
+        .font-bold { font-weight: 700; }
+        .font-extrabold { font-weight: 800; }
+        .font-black { font-weight: 900; }
+
+        .font-mono { font-family: var(--font-mono); }
+
+        .tracking-tight { letter-spacing: -0.03em; }
+        .tracking-wide { letter-spacing: 0.05em; }
+        .tracking-wider { letter-spacing: 0.1em; }
+        .uppercase { text-transform: uppercase; }
+
+        .text-secondary { color: var(--text-secondary); }
+        .text-muted { color: var(--text-muted); }
+
+        /* ============================================
+           Layout
+           ============================================ */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section {
+            padding: 6rem 0;
+        }
+
+        .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3rem; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; }
+        .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+
+        .flex { display: flex; }
+        .flex-col { flex-direction: column; }
+        .items-center { align-items: center; }
+        .justify-between { justify-content: space-between; }
+        .gap-1 { gap: 0.25rem; }
+        .gap-2 { gap: 0.5rem; }
+        .gap-3 { gap: 0.75rem; }
+        .gap-4 { gap: 1rem; }
+        .gap-6 { gap: 1.5rem; }
+        .gap-8 { gap: 2rem; }
+        .gap-12 { gap: 3rem; }
+
+        /* ============================================
+           Utilities
+           ============================================ */
+        .mt-2 { margin-top: 0.5rem; }
+        .mt-4 { margin-top: 1rem; }
+        .mt-6 { margin-top: 1.5rem; }
+        .mt-8 { margin-top: 2rem; }
+        .mt-12 { margin-top: 3rem; }
+        .mb-2 { margin-bottom: 0.5rem; }
+        .mb-4 { margin-bottom: 1rem; }
+        .mb-6 { margin-bottom: 1.5rem; }
+        .mb-8 { margin-bottom: 2rem; }
+        .mb-12 { margin-bottom: 3rem; }
+
+        .pt-6 { padding-top: 1.5rem; }
+        .pb-6 { padding-bottom: 1.5rem; }
+        .pt-12 { padding-top: 3rem; }
+        .pb-12 { padding-bottom: 3rem; }
+
+        .border-t { border-top: 1px solid var(--border); }
+        .border-b { border-bottom: 1px solid var(--border); }
+        .border { border: 1px solid var(--border); }
+        .border-l { border-left: 1px solid var(--border); }
+
+        .relative { position: relative; }
+        .absolute { position: absolute; }
+        .fixed { position: fixed; }
+        .sticky { position: sticky; }
+
+        .inset-0 { top: 0; left: 0; right: 0; bottom: 0; }
+        .top-0 { top: 0; }
+        .left-0 { left: 0; }
+        .right-0 { right: 0; }
+        .bottom-0 { bottom: 0; }
+
+        .w-full { width: 100%; }
+        .h-full { height: 100%; }
+
+        .overflow-hidden { overflow: hidden; }
+        .rounded-full { border-radius: 9999px; }
+        .rounded-lg { border-radius: 12px; }
+
+        .text-center { text-align: center; }
+
+        .opacity-0 { opacity: 0; }
+        .opacity-50 { opacity: 0.5; }
+        .opacity-70 { opacity: 0.7; }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            border: 0;
+        }
+
+        :focus-visible {
+            outline: 1px solid var(--text);
+            outline-offset: 2px;
+        }
+
+        /* ============================================
+           Navigation
+           ============================================ */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            padding: 1.5rem 0;
+            background: transparent;
+            transition: background 0.3s ease;
+        }
+
+        .navbar.scrolled {
+            background: rgba(0, 0, 0, 0.9);
+            backdrop-filter: blur(10px);
+        }
+
+        .navbar-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            letter-spacing: 0.02em;
+            transition: color 0.2s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--text);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .lang-switch {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .lang-switch:hover {
+            color: var(--text);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            padding: 4px;
+            z-index: 101;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 22px;
+            height: 1px;
+            background: var(--text);
+            transition: all 0.3s ease;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(4px, 4px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(4px, -4px);
+        }
+
+        /* ============================================
+           Hero Section
+           ============================================ */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background: url('images/hero-bg.png');
+            background-size: cover;
+            background-position: center;
+            opacity: 1;
+        }
+
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 100%);
+        }
+
+        .hero-label {
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        .hero-title {
+            font-size: clamp(3.5rem, 10vw, 8rem);
+            font-weight: 800;
+            line-height: 1;
+            letter-spacing: -0.03em;
+            text-transform: uppercase;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 480px;
+            line-height: 1.7;
+            margin-top: 2rem;
+        }
+
+        .hero-meta {
+            position: absolute;
+            bottom: 3rem;
+            right: 2rem;
+            text-align: right;
+        }
+
+        .hero-meta .year {
+            font-size: 2rem;
+            font-weight: 300;
+            color: var(--text-muted);
+        }
+
+        .hero-meta .name {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-top: 0.25rem;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2.5rem;
+        }
+
+        .btn-line {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 2rem;
+            border: 1px solid var(--border-light);
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--text);
+            transition: all 0.3s ease;
+            background: transparent;
+            cursor: pointer;
+        }
+
+        .btn-line:hover {
+            border-color: var(--text);
+            background: var(--text);
+            color: var(--bg);
+        }
+
+        .btn-solid {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 2rem;
+            background: var(--text);
+            color: var(--bg);
+            font-size: 0.875rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 1px solid var(--text);
+        }
+
+        .btn-solid:hover {
+            background: transparent;
+            color: var(--text);
+        }
+
+        .hero-scroll {
+            position: absolute;
+            bottom: 3rem;
+            left: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 1; }
+        }
+
+        /* ============================================
+           Section Headers
+           ============================================ */
+        .section-header {
+            margin-bottom: 4rem;
+        }
+
+        .section-label {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        .section-desc {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin-top: 1rem;
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           About Section
+           ============================================ */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 280px 1fr 280px;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .about-photo {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            margin-bottom: 2rem;
+            background: var(--bg-card);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+        }
+
+        .about-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-intro-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .about-intro-text {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        /* Education Timeline */
+        .about-education h4,
+        .about-skills h4,
+        .about-contact h4 {
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text);
+            margin-bottom: 1.5rem;
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 4px;
+            top: 6px;
+            bottom: 6px;
+            width: 1px;
+            background: var(--border);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 1.5rem;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -1.25rem;
+            top: 6px;
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: var(--bg);
+            border: 1px solid var(--text-muted);
+        }
+
+        .timeline-item h5 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .timeline-item p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-bottom: 0.15rem;
+        }
+
+        .timeline-item .year {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        /* Skills */
+        .skill-category {
+            margin-bottom: 2rem;
+        }
+
+        .skill-category h5 {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        .skill-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem 1.5rem;
+            list-style: none;
+        }
+
+        .skill-list li {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .skill-icon {
+            width: 16px;
+            height: 16px;
+            border-radius: 3px;
+            background: var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.6rem;
+            font-weight: 700;
+            color: var(--text);
+            flex-shrink: 0;
+        }
+
+        /* Contact Info */
+        .contact-info-item {
+            margin-bottom: 1.25rem;
+        }
+
+        .contact-info-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-info-item h6 {
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text);
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-info-item p {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        /* ============================================
+           Services
+           ============================================ */
+        .service-card {
+            padding: 2rem;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--text);
+            transition: width 0.5s ease;
+        }
+
+        .service-card:hover::before {
+            width: 100%;
+        }
+
+        .service-card:hover {
+            border-color: var(--border-light);
+            background: var(--bg-card);
+        }
+
+        .service-number {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .service-tags span {
+            font-size: 0.7rem;
+            padding: 0.25rem 0.75rem;
+            border: 1px solid var(--border);
+            color: var(--text-muted);
+            font-family: var(--font-mono);
+        }
+
+        /* ============================================
+           Portfolio Grid
+           ============================================ */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+        }
+
+        .portfolio-item {
+            position: relative;
+            cursor: pointer;
+        }
+
+        .portfolio-number {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            letter-spacing: 0.1em;
+        }
+
+        .portfolio-image {
+            aspect-ratio: 4/3;
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.25rem;
+            overflow: hidden;
+            position: relative;
+            background: var(--bg-card);
+        }
+
+        .portfolio-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease, opacity 0.3s ease;
+            opacity: 0.8;
+        }
+
+        .portfolio-item:hover .portfolio-image img {
+            transform: scale(1.03);
+            opacity: 1;
+        }
+
+        .portfolio-image-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .portfolio-image-placeholder svg {
+            margin-bottom: 1rem;
+            opacity: 0.4;
+        }
+
+        .portfolio-item h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .portfolio-item p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            font-family: var(--font-mono);
+        }
+
+        .portfolio-filters {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.5rem 1.25rem;
+            font-size: 0.75rem;
+            font-weight: 500;
+            font-family: var(--font-mono);
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            border: 1px solid transparent;
+            background: transparent;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            color: var(--text);
+            border-color: var(--border);
+        }
+
+        .modal-desc {
+            padding: 0 2rem;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+
+        .modal-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            padding: 2rem;
+            overflow-y: auto;
+            max-height: 60vh;
+        }
+
+        .modal-gallery img {
+            width: 100%;
+            aspect-ratio: 4/3;
+            object-fit: contain;
+            background: var(--bg);
+            border-radius: 0.5rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .modal-gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        .modal-gallery::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .modal-gallery::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .modal-gallery::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.1);
+            border-radius: 2px;
+        }
+
+        .img-preview-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.95);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 300;
+            cursor: zoom-out;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .img-preview-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .img-preview-overlay img {
+            max-width: 92vw;
+            max-height: 92vh;
+            object-fit: contain;
+            border-radius: 0.5rem;
+        }
+        
+        /* ============================================
+           Process
+           ============================================ */
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .process-card {
+            position: relative;
+        }
+
+        .process-number {
+            font-family: var(--font-mono);
+            font-size: 3rem;
+            font-weight: 300;
+            color: var(--border);
+            line-height: 1;
+            margin-bottom: 1.5rem;
+        }
+
+        .process-card h4 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+
+        .process-card p {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           Stats - 只保留一项
+           ============================================ */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0;
+        }
+
+        .stat-item {
+            padding: 3rem 2rem;
+            border: 1px solid var(--border);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .stat-item:hover {
+            background: var(--bg-card);
+            border-color: var(--border-light);
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.75rem;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        /* ============================================
+           Thank You Section
+           ============================================ */
+        .thank-you {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .thank-you-title {
+            font-size: clamp(3rem, 8vw, 6rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            margin-bottom: 2rem;
+        }
+
+        .thank-you-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           Footer
+           ============================================ */
+        .footer {
+            padding: 2rem 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-left {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .footer-left strong {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .footer-links a {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            transition: color 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--text);
+        }
+
+        /* ============================================
+           Back to Top
+           ============================================ */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 44px;
+            height: 44px;
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 99;
+            background: var(--bg);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            border-color: var(--text);
+            color: var(--text);
+        }
+
+        /* ============================================
+           Modal
+           ============================================ */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 200;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            padding: 2rem;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            max-width: 800px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            transform: translateY(20px);
+            transition: transform 0.3s ease;
+        }
+
+        .modal-overlay.active .modal-content {
+            transform: translateY(0);
+        }
+
+        .modal-header {
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-body {
+            padding: 2rem;
+        }
+
+        .modal-image {
+            width: 100%;
+            min-height: 300px;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-bottom: 2rem;
+            overflow: hidden;
+            padding: 1rem;
+        }
+
+        .modal-image img {
+            max-width: 100%;
+            max-height: 70vh;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .modal-body h5 {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-secondary);
+            margin-bottom: 0.75rem;
+        }
+
+        .modal-body p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-close {
+            width: 36px;
+            height: 36px;
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+            color: var(--text-muted);
+            background: none;
+            cursor: pointer;
+        }
+
+        .modal-close:hover {
+            border-color: var(--text);
+            color: var(--text);
+        }
+
+        /* ============================================
+           Animations
+           ============================================ */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+
+        /* ============================================
+           Language
+           ============================================ */
+        [data-lang="en"] .zh,
+        [data-lang="zh"] .en {
+            display: none !important;
+        }
+
+        /* ============================================
+           Responsive
+           ============================================ */
+        @media (max-width: 1024px) {
+            .about-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .about-grid > div:last-child {
+                grid-column: 1 / -1;
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .portfolio-grid {
+                gap: 2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: fixed;
+                inset: 0;
+                background: var(--bg);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 2rem;
+                z-index: 100;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links a {
+                font-size: 1.25rem;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hero-meta {
+                position: relative;
+                bottom: auto;
+                right: auto;
+                text-align: left;
+                margin-top: 3rem;
+            }
+
+            .hero-title {
+                font-size: clamp(2.5rem, 12vw, 4rem);
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .grid-2, .grid-3, .grid-4 {
+                grid-template-columns: 1fr;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 4rem 0;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                gap: 1.5rem;
+                text-align: center;
+            }
+
+            .footer-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-item {
+                padding: 2rem 1rem;
+            }
+
+            .container {
+                padding: 0 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body data-lang="zh">
+
+    <a href="#main" class="sr-only" data-lang="zh">跳到主要内容</a>
+    <a href="#main" class="sr-only" data-lang="en">Skip to main content</a>
+
+    <!-- ============================================
+         Navigation
+         ============================================ -->
+    <nav class="navbar" id="navbar" role="navigation">
+        <div class="container navbar-inner">
+            <a href="#" class="nav-logo">张俊</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" data-lang="zh">关于我</a><a href="#about" data-lang="en">About</a></li>
+                <li><a href="#services" data-lang="zh">服务项目</a><a href="#services" data-lang="en">Services</a></li>
+                <li><a href="#portfolio" data-lang="zh">作品</a><a href="#portfolio" data-lang="en">Works</a></li>
+                <li><a href="#thankyou" data-lang="zh">联系</a><a href="#thankyou" data-lang="en">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="lang-switch" id="langSwitch">ZH / EN</button>
+                <button class="hamburger" id="hamburger" aria-label="菜单">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         Hero
+         ============================================ -->
+    <section class="hero" id="hero" role="banner">
+        <div class="hero-bg"></div>
+        <div class="container" style="position: relative; z-index: 1;">
+            <div class="reveal">
+                <p class="hero-label" data-lang="zh">跨境电商视觉设计师</p>
+                <p class="hero-label" data-lang="en">Cross-Border E-Commerce Visual Designer</p>
+                <h1 class="hero-title">张俊</h1>
+                <p class="hero-subtitle" data-lang="zh">我是张俊，一名专注于跨境行业的跨境电商视觉设计师，拥有7年设计经验，其中5年跨境电商设计经验。致力于为跨境品牌提供专业的视觉设计服务。</p>
+                <p class="hero-subtitle" data-lang="en">I'm Zhang Jun, a cross-border e-commerce visual designer specializing in the cross-border industry, with 8 years of design experience, including 6 years in cross-border e-commerce.</p>
+                <div class="hero-cta">
+                    <a href="#portfolio" class="btn-solid" data-lang="zh">查看作品</a>
+                    <a href="#portfolio" class="btn-solid" data-lang="en">View Works</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-meta">
+            <div class="year">2026</div>
+            <div class="name" data-lang="zh">跨境电商视觉设计师</div>
+            <div class="name" data-lang="en">Visual Designer</div>
+        </div>
+        <div class="hero-scroll">
+            <span data-lang="zh">滚动浏览</span>
+            <span data-lang="en">Scroll</span>
+        </div>
+    </section>
+
+    <main id="main">
+
+        <!-- ============================================
+             About Me
+             ============================================ -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <!-- Left Column -->
+                    <div class="reveal">
+                        <div class="about-photo">
+                            <img src="images/avatar.jpg" alt="张俊" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                        </div>
+                        <h3 class="about-intro-title" data-lang="zh">你好</h3>
+                        <h3 class="about-intro-title" data-lang="en">Hello</h3>
+                        <p class="about-intro-text" data-lang="zh">我是张俊，一名专注于跨境行业的跨境电商视觉设计师。拥有7年设计经验，其中5年深耕跨境电商设计领域，熟悉各大电商平台的视觉规范和用户体验。</p>
+                        <p class="about-intro-text" data-lang="en">I'm Zhang Jun, a cross-border e-commerce visual designer specializing in the industry. With 8 years of design experience, including 6 years in cross-border e-commerce.</p>
+                    </div>
+
+                    <!-- Center Column -->
+                    <div class="reveal reveal-delay-1">
+                        <div class="about-education mb-8">
+                            <h4 data-lang="zh">教育背景</h4>
+                            <h4 data-lang="en">Education</h4>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <h5 data-lang="zh">电子商务 / 大专</h5>
+                                    <h5 data-lang="en">E-Commerce / Associate Degree</h5>
+                                    <p data-lang="zh">长沙南方职业学院</p>
+                                    <p data-lang="en">Changsha Nanguo Vocational College</p>
+                                    <span class="year">2016.9 - 2019.6</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-skills">
+                            <h4 data-lang="zh">专业技能</h4>
+                            <h4 data-lang="en">Skills</h4>
+                            <div class="skill-category">
+                                <h5 data-lang="zh">设计工具</h5>
+                                <h5 data-lang="en">Design Tools</h5>
+                                <ul class="skill-list">
+                                    <li><span class="skill-icon">Ps</span>Photoshop</li>
+                                    <li><span class="skill-icon">Ai</span>Illustrator</li>
+                                    <li><span class="skill-icon">GPT</span>ChatGPT</li>
+                                    <li><span class="skill-icon">Nb</span>NANO BANANA</li>
+                                    <li><span class="skill-icon">Fg</span>Figma</li>
+                                </ul>
+                            </div>
+                            <div class="skill-category">
+                                <h5 data-lang="zh">核心能力</h5>
+                                <h5 data-lang="en">Core Skills</h5>
+                                <ul class="skill-list">
+                                    <li data-lang="zh">平面设计</li>
+                                    <li data-lang="en">Graphic Design</li>
+                                    <li data-lang="zh">AI创意生图</li>
+                                    <li data-lang="en">AI Image Generation</li>
+                                    <li data-lang="zh">产品精修</li>
+                                    <li data-lang="en">Product Retouching</li>
+                                    <li data-lang="zh">创意排版</li>
+                                    <li data-lang="en">Creative Layout</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="reveal reveal-delay-2">
+                        <div class="about-contact">
+                            <h4 data-lang="zh">联系方式</h4>
+                            <h4 data-lang="en">Contact</h4>
+                            <div class="contact-info-item">
+                                <h6 data-lang="zh">电话 / 微信</h6>
+                                <h6 data-lang="en">Phone / WeChat</h6>
+                                <p>17673642724</p>
+                            </div>
+                            <div class="contact-info-item">
+                                <h6 data-lang="zh">邮箱</h6>
+                                <h6 data-lang="en">E-Mail</h6>
+                                <p>1244049027@qq.com</p>
+                            </div>
+                            <div class="contact-info-item">
+                                <h6 data-lang="zh">年龄</h6>
+                                <h6 data-lang="en">Age</h6>
+                                <p data-lang="zh">27岁</p>
+                                <p data-lang="en">27 Years Old</p>
+                            </div>
+                            <div class="contact-info-item">
+                                <h6 data-lang="zh">经验</h6>
+                                <h6 data-lang="en">Experience</h6>
+                                <p data-lang="zh">7年设计经验 / 5年跨境电商设计</p>
+                                <p data-lang="en">7 Years Design / 5 Years Cross-Border Design</p>
+                            </div>
+                            <div class="mt-8">
+                                <a href="#" class="btn-line" data-lang="zh">下载简历</a>
+                                <a href="#" class="btn-line" data-lang="en">Download CV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             Services
+             ============================================ -->
+        <section class="section" id="services" style="background: var(--bg-elevated);">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-label" data-lang="zh">服务项目</p>
+                    <p class="section-label" data-lang="en">Services</p>
+                    <h2 class="section-title" data-lang="zh">我能为您提供什么</h2>
+                    <h2 class="section-title" data-lang="en">What I Can Do For You</h2>
+                    <p class="section-desc" data-lang="zh">专业的跨境电商视觉设计服务，专注平面、AI创意、产品精修和创意排版</p>
+                    <p class="section-desc" data-lang="en">Professional cross-border e-commerce visual design services, focusing on graphic design, AI creativity, product retouching, and creative layout</p>
+                </div>
+
+                <div class="grid-4">
+                    <div class="service-card reveal">
+                        <div class="service-number">01</div>
+                        <h3 data-lang="zh">平面设计</h3>
+                        <h3 data-lang="en">Graphic Design</h3>
+                        <p data-lang="zh">电商海报、社交媒体图片、广告素材、宣传册等平面设计，打造视觉冲击力</p>
+                        <p data-lang="en">E-commerce posters, social media graphics, ad creatives, brochures</p>
+                        <div class="service-tags">
+                            <span data-lang="zh">海报</span><span data-lang="en">Poster</span>
+                            <span data-lang="zh">社媒</span><span data-lang="en">Social</span>
+                            <span data-lang="zh">广告</span><span data-lang="en">Ads</span>
+                        </div>
+                    </div>
+                    <div class="service-card reveal reveal-delay-1">
+                        <div class="service-number">02</div>
+                        <h3 data-lang="zh">AI创意生图</h3>
+                        <h3 data-lang="en">AI Image Generation</h3>
+                        <p data-lang="zh">运用AI技术生成创意图片，快速产出高质量视觉素材，提升设计效率</p>
+                        <p data-lang="en">Using AI to generate creative images, quickly producing high-quality visual assets</p>
+                        <div class="service-tags">
+                            <span>AI</span>
+                            <span data-lang="zh">创意</span><span data-lang="en">Creative</span>
+                            <span data-lang="zh">素材</span><span data-lang="en">Assets</span>
+                        </div>
+                    </div>
+                    <div class="service-card reveal reveal-delay-2">
+                        <div class="service-number">03</div>
+                        <h3 data-lang="zh">产品精修</h3>
+                        <h3 data-lang="en">Product Retouching</h3>
+                        <p data-lang="zh">专业产品图片精修，提升产品质感，优化细节，让产品更具吸引力</p>
+                        <p data-lang="en">Professional product image retouching, enhancing product texture and details</p>
+                        <div class="service-tags">
+                            <span data-lang="zh">精修</span><span data-lang="en">Retouch</span>
+                            <span data-lang="zh">质感</span><span data-lang="en">Texture</span>
+                            <span data-lang="zh">细节</span><span data-lang="en">Details</span>
+                        </div>
+                    </div>
+                    <div class="service-card reveal reveal-delay-3">
+                        <div class="service-number">04</div>
+                        <h3 data-lang="zh">创意排版</h3>
+                        <h3 data-lang="en">Creative Layout</h3>
+                        <p data-lang="zh">创新排版设计，提升视觉层次感和阅读体验，让信息传达更高效</p>
+                        <p data-lang="en">Innovative layout design, enhancing visual hierarchy and reading experience</p>
+                        <div class="service-tags">
+                            <span data-lang="zh">排版</span><span data-lang="en">Layout</span>
+                            <span data-lang="zh">层次</span><span data-lang="en">Hierarchy</span>
+                            <span data-lang="zh">体验</span><span data-lang="en">Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             Portfolio
+             ============================================ -->
+        <section class="section" id="portfolio">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-label" data-lang="zh">精选作品</p>
+                    <p class="section-label" data-lang="en">Featured Works</p>
+                    <h2 class="section-title" data-lang="zh">精选作品展示</h2>
+                    <h2 class="section-title" data-lang="en">Featured Portfolio</h2>
+                    <p class="section-desc" data-lang="zh">每一个项目都是对跨境电商视觉设计的探索与实践</p>
+                    <p class="section-desc" data-lang="en">Every project is an exploration and practice of cross-border e-commerce visual design</p>
+                </div>
+
+                <div class="portfolio-filters reveal">
+                    <button class="filter-btn active" data-filter="all">全部</button>
+                    <button class="filter-btn" data-filter="led">LED面罩</button>
+                    <button class="filter-btn" data-filter="grill">微波炉烤盘</button>
+                    <button class="filter-btn" data-filter="litter">折叠猫砂盆</button>
+                    <button class="filter-btn" data-filter="doll">钩针玩偶</button>
+                    <button class="filter-btn" data-filter="mahjong">麻将</button>
+                    <button class="filter-btn" data-filter="hub">HUB</button>
+                    <button class="filter-btn" data-filter="switch">切换器</button>
+                    <button class="filter-btn" data-filter="shop">周边旗舰店</button>
+                    <button class="filter-btn" data-filter="fan">小风扇</button>
+                    <button class="filter-btn" data-filter="handfan">手持小风扇</button>
+                    <button class="filter-btn" data-filter="dock">拓展坞</button>
+                    <button class="filter-btn" data-filter="bracket">机箱托架</button>
+                </div>
+
+                <div class="portfolio-grid" id="portfolioGrid">
+                    <!-- Portfolio items rendered by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             Design Process
+             ============================================ -->
+        <section class="section" id="process" style="background: var(--bg-elevated);">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-label" data-lang="zh">设计流程</p>
+                    <p class="section-label" data-lang="en">Process</p>
+                    <h2 class="section-title" data-lang="zh">我的设计流程</h2>
+                    <h2 class="section-title" data-lang="en">My Design Process</h2>
+                    <p class="section-desc" data-lang="zh">透明高效的合作流程，确保项目按时高质量交付</p>
+                    <p class="section-desc" data-lang="en">Transparent and efficient collaboration process</p>
+                </div>
+
+                <div class="process-grid">
+                    <div class="process-card reveal">
+                        <div class="process-number">01</div>
+                        <h4 data-lang="zh">需求沟通</h4>
+                        <h4 data-lang="en">Discovery</h4>
+                        <p data-lang="zh">深入了解品牌和目标，明确项目需求、目标受众和期望效果</p>
+                        <p data-lang="en">Deep dive into brand and goals, clarify requirements and target audience</p>
+                    </div>
+                    <div class="process-card reveal reveal-delay-1">
+                        <div class="process-number">02</div>
+                        <h4 data-lang="zh">方案策划</h4>
+                        <h4 data-lang="en">Strategy</h4>
+                        <p data-lang="zh">制定设计策略和时间规划，提交初步方案和方向建议</p>
+                        <p data-lang="en">Develop design strategy and timeline, present initial concepts</p>
+                    </div>
+                    <div class="process-card reveal reveal-delay-2">
+                        <div class="process-number">03</div>
+                        <h4 data-lang="zh">设计执行</h4>
+                        <h4 data-lang="en">Execution</h4>
+                        <p data-lang="zh">根据反馈进行修改和优化，完成高质量设计稿</p>
+                        <p data-lang="en">Iterate based on feedback, refine and optimize designs</p>
+                    </div>
+                    <div class="process-card reveal reveal-delay-3">
+                        <div class="process-number">04</div>
+                        <h4 data-lang="zh">交付验收</h4>
+                        <h4 data-lang="en">Delivery</h4>
+                        <p data-lang="zh">提供所有源文件和使用指南，确保对最终成果满意</p>
+                        <p data-lang="en">Provide source files and guidelines, ensure satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             Stats - 只保留一项
+             ============================================ -->
+        <section class="section" id="stats" style="padding: 0;">
+            <div class="stats-grid">
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="8">0</div>
+                    <div class="stat-label" data-lang="zh">年经验</div>
+                    <div class="stat-label" data-lang="en">Years</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             Thank You Section
+             ============================================ -->
+        <section class="section thank-you" id="thankyou">
+            <div class="container">
+                <div class="reveal">
+                    <h2 class="thank-you-title" data-lang="zh">谢谢</h2>
+                    <h2 class="thank-you-title" data-lang="en">Thank You</h2>
+                    <p class="thank-you-subtitle" data-lang="zh">感谢您花时间浏览我的作品集。如果您对我的设计服务感兴趣，欢迎通过以下方式联系我：</p>
+                    <p class="thank-you-subtitle" data-lang="en">Thank you for taking the time to browse my portfolio. If you're interested in my design services, feel free to contact me:</p>
+                    <div class="hero-cta" style="justify-content: center; flex-wrap: wrap;">
+                        <a href="tel:17673642724" class="btn-solid" data-lang="zh">📱 电话联系</a>
+                        <a href="tel:17673642724" class="btn-solid" data-lang="en">📱 Call</a>
+                        <a href="mailto:1244049027@qq.com" class="btn-line" data-lang="zh">✉️ 邮件联系</a>
+                        <a href="mailto:1244049027@qq.com" class="btn-line" data-lang="en">✉️ Email</a>
+                        <a href="#hero" class="btn-line" data-lang="zh">回到顶部</a>
+                        <a href="#hero" class="btn-line" data-lang="en">Back to Top</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================
+         Footer
+         ============================================ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <strong>张俊</strong> &copy; 2026 <span data-lang="zh">跨境电商视觉设计师</span><span data-lang="en">Cross-Border Visual Designer</span>
+            </div>
+            <ul class="footer-links">
+                <li><a href="#about" data-lang="zh">关于</a><a href="#about" data-lang="en">About</a></li>
+                <li><a href="#services" data-lang="zh">服务</a><a href="#services" data-lang="en">Services</a></li>
+                <li><a href="#portfolio" data-lang="zh">作品</a><a href="#portfolio" data-lang="en">Works</a></li>
+                <li><a href="#thankyou" data-lang="zh">联系</a><a href="#thankyou" data-lang="en">Contact</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         Back to Top
+         ============================================ -->
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <!-- ============================================
+         Modal - 图片画廊
+         ============================================ -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div>
+                    <h3 id="modalTitleZh" data-lang="zh"></h3>
+                    <h3 id="modalTitleEn" data-lang="en"></h3>
+                </div>
+                <button class="modal-close" id="modalClose" aria-label="关闭">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <p class="modal-desc" id="modalDesc" style="padding: 0 2rem; color: var(--text-secondary); font-size: 0.85rem;"></p>
+            <div class="modal-gallery" id="modalGallery" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; padding: 2rem; overflow-y: auto; max-height: 60vh;"></div>
+        </div>
+    </div>
+
+    <!-- 全屏图片预览 -->
+    <div class="img-preview-overlay" id="imgPreviewOverlay" style="position: fixed; inset: 0; background: rgba(0,0,0,0.95); display: flex; align-items: center; justify-content: center; z-index: 200; cursor: zoom-out; opacity: 0; pointer-events: none; transition: opacity 0.3s ease;">
+        <img id="imgPreviewImg" src="" alt="preview" style="max-width: 92vw; max-height: 92vh; object-fit: contain; border-radius: 0.5rem;">
+    </div>
+
+    <!-- ============================================
+         JavaScript
+         ============================================ -->
+    <script src="portfolio_items.js"></script>
+    <script>
+        'use strict';
+
+        // ============================================
+        // DOM Ready
+        // ============================================
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // ---------- Render Portfolio ----------
+            const portfolioGrid = document.getElementById('portfolioGrid');
+            if (portfolioGrid && typeof portfolioItems !== 'undefined') {
+                portfolioGrid.innerHTML = portfolioItems.map((item, idx) => `
+                    <div class="portfolio-item reveal" data-category="${item.category}" onclick="openModal(${item.id})" style="transition-delay: ${idx * 0.05}s">
+                        <div class="portfolio-number">0${idx + 1}</div>
+                        <div class="portfolio-image">
+                            <img src="${item.cover || item.images[0]}" alt="${item.title.en}" loading="lazy">
+                        </div>
+                        <h4 data-lang="zh">${item.title.zh}</h4>
+                        <h4 data-lang="en">${item.title.en}</h4>
+                        <p data-lang="zh">${item.desc.zh}</p>
+                        <p data-lang="en">${item.desc.en}</p>
+                    </div>
+                `).join('');
+            }
+
+            // ---------- Filter Buttons ----------
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.dataset.filter;
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    document.querySelectorAll('.portfolio-item').forEach(item => {
+                        if (filter === 'all' || item.dataset.category === filter) {
+                            item.style.display = '';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // ---------- Modal ----------
+            window.openModal = function(id) {
+                const item = portfolioItems.find(p => p.id === id);
+                if (!item) return;
+
+                const overlay = document.getElementById('modalOverlay');
+                const gallery = document.getElementById('modalGallery');
+                const titleZh = document.getElementById('modalTitleZh');
+                const titleEn = document.getElementById('modalTitleEn');
+                const desc = document.getElementById('modalDesc');
+                
+                if (overlay && gallery && titleZh && titleEn) {
+                    // Update title
+                    titleZh.textContent = item.title.zh;
+                    titleEn.textContent = item.title.en;
+                    desc.textContent = item.desc.zh;
+                    
+                    // Render gallery with ALL images
+                    gallery.innerHTML = item.images.map(src => 
+                        `<img src="${src}" alt="${item.title.en}" loading="lazy" onclick="window._showPreview(this.src)" style="width: 100%; aspect-ratio: 4/3; object-fit: contain; background: var(--bg-card); border-radius: 0.5rem; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">`
+                    ).join('');
+                    
+                    overlay.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                }
+            };
+
+            // ---------- Image Preview ----------
+            window._showPreview = function(src) {
+                const previewOv = document.getElementById('imgPreviewOverlay');
+                const previewImg = document.getElementById('imgPreviewImg');
+                if (previewOv && previewImg) {
+                    previewImg.src = src;
+                    previewOv.classList.add('active');
+                }
+            };
+
+            // Close image preview
+            const imgPreviewOv = document.getElementById('imgPreviewOverlay');
+            if (imgPreviewOv) {
+                imgPreviewOv.addEventListener('click', () => {
+                    imgPreviewOv.classList.remove('active');
+                    document.getElementById('imgPreviewImg').src = '';
+                });
+            }
+
+            const modalOverlay = document.getElementById('modalOverlay');
+            if (modalOverlay) {
+                modalOverlay.addEventListener('click', (e) => {
+                    if (e.target === modalOverlay) {
+                        modalOverlay.classList.remove('active');
+                        document.body.style.overflow = '';
+                    }
+                });
+            }
+
+            const modalClose = document.getElementById('modalClose');
+            if (modalClose) {
+                modalClose.addEventListener('click', () => {
+                    if (modalOverlay) {
+                        modalOverlay.classList.remove('active');
+                        document.body.style.overflow = '';
+                    }
+                });
+            }
+
+            // ---------- Navbar Scroll ----------
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+
+            // ---------- Back to Top ----------
+            const backToTop = document.getElementById('backToTop');
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTop.classList.add('visible');
+                } else {
+                    backToTop.classList.remove('visible');
+                }
+            });
+
+            backToTop.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // ---------- Hamburger Menu ----------
+            const hamburger = document.getElementById('hamburger');
+            const navLinks = document.getElementById('navLinks');
+
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    navLinks.classList.remove('active');
+                });
+            });
+
+            // ---------- Language Switch ----------
+            const langSwitch = document.getElementById('langSwitch');
+            langSwitch.addEventListener('click', () => {
+                const body = document.body;
+                const current = body.getAttribute('data-lang');
+                const next = current === 'zh' ? 'en' : 'zh';
+                body.setAttribute('data-lang', next);
+                langSwitch.textContent = next === 'zh' ? 'ZH / EN' : 'EN / ZH';
+            });
+
+            // ---------- Scroll Reveal ----------
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // ---------- Number Counter ----------
+            const statNumber = document.querySelector('.stat-number');
+            const counterObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const target = parseInt(entry.target.getAttribute('data-target'));
+                        const duration = 2000;
+                        const step = target / (duration / 16);
+                        let current = 0;
+
+                        const timer = setInterval(() => {
+                            current += step;
+                            if (current >= target) {
+                                entry.target.textContent = target;
+                                clearInterval(timer);
+                            } else {
+                                entry.target.textContent = Math.floor(current);
+                            }
+                        }, 16);
+
+                        counterObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            if (statNumber) {
+                counterObserver.observe(statNumber);
+            }
+
+        });
+    </script>
+
+        <script src="portfolio_items.js"></script>
+    </body>
+</html>
